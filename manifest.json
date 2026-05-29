@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "No-more-horsi",
+  "version": "1.0",
+  "description": "Removes all 'horsi's from every website you visit.",
+  
+  "content_scripts": [
+    {
+      "js": ["content.js"],
+      "matches": ["<all_urls>"],
+      "world":"MAIN"
+
+      
+    }
+  ]
+}
